@@ -77,6 +77,3 @@ DELETE http://localhost:8080/veiculos/{id}
     "id": 1
   }
 }
-Objetivo do projeto
-
-O objetivo do sistema é auxiliar concessionárias e lojas de veículos no controle de estoque, permitindo cadastrar, consultar, atualizar e remover informações de veículos de forma organizada.
